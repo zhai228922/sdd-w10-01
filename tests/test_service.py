@@ -112,3 +112,6 @@ def test_handle_message_routes_with_mock_ai(db):
     # 4. 無法辨識路線
     r4 = service.handle_message(db, "今天天氣真好", "王小明", lambda p: "未知|未知|未知")
     assert r4["ok"] is False
+ # ---------------- W12 第一輪 ----------------
+def test_w12_count_waiting(sample_db):
+   assert service.count_waiting(sample_db) == 3
