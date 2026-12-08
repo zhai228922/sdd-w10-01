@@ -1,5 +1,7 @@
 # 校園失物招領系統 | W10 協作版本 0
-![CI](https://github.com)
+
+![CI](https://github.com/zhai228922/sdd-w10-01/actions/workflows/ci.yml/badge.svg)
+
 
 
 
