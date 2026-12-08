@@ -112,4 +112,12 @@ def test_round2_parse_message_with_fake_and_keyword_ask():
     }
     # 不在對照表內的輸入會回空字串，整理後全為「未知」
     assert ai_parser.parse_message("完全沒看過的句子", fake_ask)["action"] == "未知"
+    # ---------------- W12 第一輪 ----------------
+@pytest.mark.parametrize("text, expected", [
+    ("我要認領３號", "我要認領3號"),
+    ("認領１２號", "認領12號"),
+    ("沒有數字", "沒有數字"),
+])
+def test_w12_to_halfwidth_digits(text, expected):
+    assert ai_parser.to_halfwidth_digits(text) == expected
 
