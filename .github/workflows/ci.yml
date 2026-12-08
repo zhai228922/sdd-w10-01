@@ -34,4 +34,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: pip install pytest
+      
       - run: python -m pytest
+
+            - name: mutant 檢查（加分 B）
+        run: python mutation_check.py --strict
+
