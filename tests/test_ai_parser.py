@@ -128,6 +128,10 @@ def test_w12_to_halfwidth_digits(text, expected):
 ])
 def test_w12_to_halfwidth_more(text, expected):
     assert ai_parser.to_halfwidth_digits(text) == expected
+# ---------------- W12 加分 B 補測試 ----------------
+def test_w12_parse_reply_picks_first_category():
+    res = ai_parser.parse_reply("登記|我撿到雨傘和水壺|圖書館", "我在圖書館撿到東西")
+    assert res["category"] == "雨傘"
 
 
 
