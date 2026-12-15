@@ -22,7 +22,7 @@ def report_found(db_path, category, location, description=""):
     if location not in LOCATIONS:
         return _result(False, "請說明在哪裡撿到的（例如：圖書館、餐廳）。")
     new_id = repo.add_item(db_path, category, location, description)
-    return _result(True, f"已登記：{location}撿到的{category}，編號 {new_id}。請送到系辦。",
+    return _result(True, f"已登記：{location}撿到的{category}，編號 {new_id}。請在週一至週五 9:00–17:00 送到系辦。。",
                    {"id": new_id})
 
 
